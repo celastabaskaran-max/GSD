@@ -1,0 +1,26 @@
+/* style.css */
+
+/* Remove default margins and make the canvas fill the screen */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1d1d1d; /* Dungeon-like dark background */
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* Center Phaser canvas */
+canvas {
+    display: block;
+    margin: 0 auto;
+    image-rendering: pixelated; /* Optional: makes pixel sprites sharper */
+}
+
+/* Optional: styling for debug text (if you add it later) */
+.debug-text {
+    color: white;
+    font-size: 16px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
